@@ -39,9 +39,9 @@ export const Hero = ({
                 </svg>
               </div>
               <div className="text-left">
-                <p className="text-sm text-light-600">✦ $680B Market</p>
+                <p className="text-sm text-light-600">✦ $3.4T Market Volume</p>
                 <p className="font-medium text-light-400">
-                  Only $40B Served
+                  SME Traders ~34%
                 </p>
               </div>
             </div>
@@ -53,9 +53,9 @@ export const Hero = ({
                 </svg>
               </div>
               <div className="text-left">
-                <p className="text-sm text-light-600">$ $200B+ in Stablecoins</p>
+                <p className="text-sm text-light-600">$ $2.5T Financing Gap</p>
                 <p className="font-medium text-light-400">
-                  Seeking Yield
+                  Asian Development Bank
                 </p>
               </div>
             </div>

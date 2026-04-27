@@ -1,5 +1,5 @@
 import React from 'react';
-import { LockIcon, LineChartIcon, ServerIcon } from 'lucide-react';
+import { CalendarIcon, BarChart2Icon, PercentIcon } from 'lucide-react';
 interface FeatureItem {
   title: string;
   description: string;
@@ -18,13 +18,13 @@ export const Features = ({
 }: FeaturesProps) => {
   const featuresWithIcons: FeatureItem[] = [{
     ...items[0],
-    icon: <LockIcon className="w-8 h-8 text-primary-400" />
+    icon: <CalendarIcon className="w-8 h-8 text-primary-400" />
   }, {
     ...items[1],
-    icon: <LineChartIcon className="w-8 h-8 text-primary-400" />
+    icon: <BarChart2Icon className="w-8 h-8 text-primary-400" />
   }, {
     ...items[2],
-    icon: <ServerIcon className="w-8 h-8 text-primary-400" />
+    icon: <PercentIcon className="w-8 h-8 text-primary-400" />
   }];
   return <section id="features" className="py-24 bg-dark-400">
       <div className="container mx-auto px-6">

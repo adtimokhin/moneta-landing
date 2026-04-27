@@ -1,5 +1,5 @@
 import React from 'react';
-import { ShieldCheckIcon, ZapIcon, CoinsIcon, AnchorIcon } from 'lucide-react';
+import { FileTextIcon, GlobeIcon, EyeIcon, LayersIcon, TrendingUpIcon, CheckCircleIcon } from 'lucide-react';
 interface AdvantageItem {
   title: string;
   description: string;
@@ -12,23 +12,22 @@ interface AdvantagesProps {
     description: string;
   }>;
 }
+const icons = [
+  <FileTextIcon className="w-6 h-6 text-primary-400" />,
+  <GlobeIcon className="w-6 h-6 text-primary-400" />,
+  <EyeIcon className="w-6 h-6 text-primary-400" />,
+  <LayersIcon className="w-6 h-6 text-primary-400" />,
+  <TrendingUpIcon className="w-6 h-6 text-primary-400" />,
+  <CheckCircleIcon className="w-6 h-6 text-primary-400" />,
+];
 export const Advantages = ({
   sectionTitle,
   items
 }: AdvantagesProps) => {
-  const advantagesWithIcons: AdvantageItem[] = [{
-    ...items[0],
-    icon: <ShieldCheckIcon className="w-6 h-6 text-primary-400" />
-  }, {
-    ...items[1],
-    icon: <ZapIcon className="w-6 h-6 text-primary-400" />
-  }, {
-    ...items[2],
-    icon: <CoinsIcon className="w-6 h-6 text-primary-400" />
-  }, {
-    ...items[3],
-    icon: <AnchorIcon className="w-6 h-6 text-primary-400" />
-  }];
+  const advantagesWithIcons: AdvantageItem[] = items.map((item, i) => ({
+    ...item,
+    icon: icons[i] ?? icons[0],
+  }));
   return <section id="advantages" className="py-24 bg-dark-300">
       <div className="container mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-16 bg-gradient-to-r from-primary-400 to-secondary-400 bg-clip-text text-transparent">

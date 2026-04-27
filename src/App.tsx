@@ -9,43 +9,49 @@ export function App() {
   // Site data
   const siteData = {
     hero: {
-      title: 'Digitizing Commodity Trade Receivables with Blockchain Economics',
-      subtitle: 'Connecting commodity traders who need instant liquidity with stablecoin investors seeking real-world yield\u2014through tokenized, blockchain-settled receivables.',
+      title: 'Unlocking A $3.4T Market By Integrating AI Into The Commodity Financing.',
+      subtitle: 'Global commodity trading moves $10 trillion annually, and SME traders account for ~34% of that volume. A $2.5T financing gap leaves them underserved\u2014Moneta Financial changes that.',
       cta_text: 'Book a Demo Call \u2192',
       cta_link: 'https://calendly.com/adtimokhin/bunkering-brokering-intro-call'
     },
     advantages: {
-      section_title: 'Our Platform Capabilities',
+      section_title: 'Our Solution',
       items: [{
-        title: 'Tokenized Receivables Marketplace',
-        description: 'Moneta transforms commodity trade receivables into tokenized assets. Traders upload invoices, we tokenize them, and accredited investors purchase them individually or through our diversified pool\u2014unlocking liquidity that traditional platforms can\'t reach.'
+        title: 'Document Intelligence Layer',
+        description: 'AI extracts structured data across documents, cross-referencing information to flag inconsistencies.'
       }, {
-        title: 'Blockchain-Settled Infrastructure',
-        description: 'At ~$0.10 per transaction, blockchain settlement makes short-term receivables economically viable where traditional securitization fails. What once required expensive clearinghouse fees now happens efficiently on-chain, making the unit economics finally work.'
+        title: 'Jurisdiction Intelligence Agent',
+        description: 'AI verifies parties through multiple company registries, like SEC EDGAR and ACRA, resolving shell entity networks.'
       }, {
-        title: 'No Recall Rights',
-        description: 'Unlike competitors (TradeQ, LiquidX, Mitigram, Komgo), we eliminate recall options entirely. Traders get payment certainty without unexpected early repayment demands that create operational uncertainty.'
+        title: 'Physical Shipment Verifier',
+        description: 'Using computer vision, port-deployed cameras check that the ship weights as much as it claims to.'
       }, {
-        title: 'Built for Commodity Trading',
-        description: 'Every part of Moneta is tailored for commodity trading\u2014understanding bunker contracts, agricultural receivables, metal trading invoices, and the counterparty structures unique to physical commodity markets.'
+        title: 'Fractional Participation',
+        description: 'This would allow investors to buy shares of receivables, at a minimum price of $100K, rather than whole receivables (costing up to $100M).'
+      }, {
+        title: 'Built-In Hedge',
+        description: 'Investors can diversify across geographies and commodities, hedging against concentrated risk.'
+      }, {
+        title: 'Transparency',
+        description: 'Every receivable in the pool is AI-verified and traceable, giving investors more confidence in the asset.'
       }]
     },
     features: {
-      section_title: 'What Powers Moneta',
+      section_title: 'Investment Opportunity',
       items: [{
-        title: 'Zero-Knowledge Proof Infrastructure',
-        description: 'Our proof engine validates receivable authenticity and trader creditworthiness without exposing sensitive trade data, establishing a verifiable layer of trust while preserving commercial privacy for all participants.'
+        title: 'Short Duration',
+        description: 'Maturity of 30-90 days, allowing for multiple investments, annually.'
       }, {
-        title: 'Real-Time Portfolio Insights',
-        description: 'A unified dashboard gives traders and investors transparent visibility into receivable status, portfolio exposure, and performance\u2014continuously updated and auditable on-chain.'
+        title: 'Uncorrelated Assets',
+        description: 'Trade receivables are spread across geographies, sectors, and counterparties. Each is tied to its own trade, so returns don\'t move with markets, or with each other.'
       }, {
-        title: 'Secure Cloud-Native Architecture',
-        description: "Moneta's microservice system combines blockchain-backed settlement with enterprise-grade databases, ensuring reliability, scalability, and compliance. Smart contracts automate escrow and distribution without manual reconciliation."
+        title: 'Stable Yield',
+        description: 'Receivables yield a stable ~8-12% return to investors.'
       }]
     },
     closing_cta: {
-      title: 'Join the Future of Commodity Trade Finance',
-      subtitle: "Whether you're a commodity trader needing liquidity or an accredited investor seeking stablecoin yield\u2014Moneta makes it possible to move capital with verifiable trust and blockchain economics.",
+      title: 'A $10 trillion industry runs on potholes. We\'re filling the one that leaves 30% of the market unfinanced.',
+      subtitle: 'SME commodity traders get the liquidity they need to grow. Accredited investors get access to stable, uncorrelated yields of 8-12%. Moneta Financial makes both possible.',
       cta_text: 'Book a Demo Call \u2192',
       cta_link: 'https://calendly.com/adtimokhin/bunkering-brokering-intro-call'
     }

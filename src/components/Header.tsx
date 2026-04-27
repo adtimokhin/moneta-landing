@@ -18,13 +18,11 @@ export const Header = () => {
           : "bg-transparent"
       }`}
     >
-      <div className="container mx-auto px-6 py-5 flex items-center justify-between">
-        <div className="flex items-center">
-          <span className="text-2xl font-bold bg-gradient-to-r from-primary-400 to-secondary-400 bg-clip-text text-transparent">
-            Moneta Financial
-          </span>
-        </div>
-        <div className="hidden md:flex space-x-10">
+      <div className="container mx-auto px-6 py-5 flex items-center justify-center gap-10">
+        <span className="text-2xl font-bold bg-gradient-to-r from-primary-400 to-secondary-400 bg-clip-text text-transparent">
+          Moneta Financial
+        </span>
+        <div className="hidden md:flex items-center gap-10">
           <a
             href="#advantages"
             className="text-light-500 hover:text-light-300 font-medium transition-colors duration-300"
@@ -72,7 +70,7 @@ export const Header = () => {
             </a>
             <a
               href="#features"
-              className="text-light-500 text-center hover:text-light-300 font-medium py-2 transition-colors duration-300"
+              className="text-light-500 hover:text-light-300 font-medium py-2 transition-colors duration-300"
               onClick={() => setMobileMenuOpen(false)}
             >
               Features
