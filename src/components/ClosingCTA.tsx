@@ -29,9 +29,9 @@ export const ClosingCTA = ({
             <Button href={ctaLink} variant="primary" className="px-8">
               {ctaText}
             </Button>
-            <Button href="#" variant="outline">
+            {/* <Button href="#" variant="outline">
               Learn More
-            </Button>
+            </Button> */}
           </div>
           
         </div>

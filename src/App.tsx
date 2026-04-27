@@ -9,7 +9,7 @@ export function App() {
   // Site data
   const siteData = {
     hero: {
-      title: 'Unlocking A $3.4T Market By Integrating AI Into The Commodity Financing.',
+      title: 'Unlocking A $3.4T Market By Integrating AI Into Commodity Financing.',
       subtitle: 'Global commodity trading moves $10 trillion annually, and SME traders account for ~34% of that volume. A $2.5T financing gap leaves them underserved\u2014Moneta Financial changes that.',
       cta_text: 'Book a Demo Call \u2192',
       cta_link: 'https://calendly.com/adtimokhin/bunkering-brokering-intro-call'
