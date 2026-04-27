@@ -39,7 +39,7 @@ export const Header = () => {
             href="https://calendly.com/moneta/demo"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-5 py-2 bg-dark-200 text-light-300 hover:text-light-100 rounded-md hover:bg-dark-300 border border-dark-100 transition-colors"
+            className="px-5 py-2 bg-primary-400 text-white hover:bg-primary-500 rounded-md border border-primary-400 transition-colors"
           >
             Book a Demo
           </a>
@@ -59,7 +59,7 @@ export const Header = () => {
       </div>
       {/* Mobile menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-dark-300 shadow-lg shadow-dark-900/20 border-t border-dark-200">
+        <div className="md:hidden bg-dark-400 shadow-lg shadow-dark-900/10 border-t border-dark-200">
           <div className="container mx-auto px-6 py-4 flex flex-col space-y-4">
             <a
               href="#advantages"
@@ -79,7 +79,7 @@ export const Header = () => {
               href="https://calendly.com/moneta/demo"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-5 py-2 text-center bg-dark-200 text-light-300 hover:text-light-100 rounded-md hover:bg-dark-300 border border-dark-100 transition-colors text-center"
+              className="px-5 py-2 text-center bg-primary-400 text-white hover:bg-primary-500 rounded-md border border-primary-400 transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >
               Book a Demo

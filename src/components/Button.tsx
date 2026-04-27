@@ -13,9 +13,9 @@ export const Button = ({
 }: ButtonProps) => {
   const baseStyles = 'inline-block px-6 py-3 rounded-md font-medium transition-all duration-300 text-center';
   const variantStyles = {
-    primary: 'bg-dark-100 hover:bg-dark-200 text-light-300 hover:text-light-100 border border-dark-300 shadow-sm',
-    secondary: 'bg-dark-300 hover:bg-dark-200 text-light-300 hover:text-light-100 border border-dark-200 shadow-sm',
-    outline: 'border border-light-600 text-light-500 hover:text-light-300 hover:border-light-400'
+    primary: 'bg-primary-400 hover:bg-primary-500 text-white border border-primary-400 shadow-sm',
+    secondary: 'bg-dark-300 hover:bg-dark-200 text-light-300 hover:text-light-200 border border-dark-200 shadow-sm',
+    outline: 'border border-primary-400 text-primary-400 hover:bg-primary-400 hover:text-white'
   };
   const buttonClasses = `${baseStyles} ${variantStyles[variant]} ${className}`;
   return href ? <a href={href} className={buttonClasses} target="_blank" rel="noopener noreferrer">

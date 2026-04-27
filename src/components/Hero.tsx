@@ -15,8 +15,8 @@ export const Hero = ({
   return <section className="relative w-full min-h-[90vh] flex items-center bg-dark-400 overflow-hidden">
       {/* Background elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-20 left-20 w-64 h-64 bg-dark-300/20 rounded-full mix-blend-screen filter blur-3xl"></div>
-        <div className="absolute bottom-20 right-20 w-80 h-80 bg-dark-300/20 rounded-full mix-blend-screen filter blur-3xl"></div>
+        <div className="absolute top-20 left-20 w-64 h-64 bg-primary-400/8 rounded-full mix-blend-multiply filter blur-3xl"></div>
+        <div className="absolute bottom-20 right-20 w-80 h-80 bg-primary-400/8 rounded-full mix-blend-multiply filter blur-3xl"></div>
       </div>
       {/* Grid overlay */}
       <div className="absolute inset-0 bg-grid-pattern opacity-5"></div>
